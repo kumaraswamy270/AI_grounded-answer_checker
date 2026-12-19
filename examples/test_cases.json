@@ -1,0 +1,20 @@
+[
+  {
+    "name": "fully_supported",
+    "reference": "Our company offers a 30-day return policy. Customers must provide the original receipt to receive a refund. Refunds are processed within 7 business days.",
+    "answer": "Customers can return products within 30 days. Customers must provide the original receipt for a refund.",
+    "expected_verdict": "SUPPORTED"
+  },
+  {
+    "name": "unsupported",
+    "reference": "Refunds are processed within 7 business days after we receive the returned item. Shipping fees are non-refundable.",
+    "answer": "Refunds are processed within 2 business days. Shipping fees are refunded in full.",
+    "expected_verdict": "NOT_SUPPORTED"
+  },
+  {
+    "name": "partially_supported",
+    "reference": "Our company offers a 30-day return policy. Customers must provide the original receipt. Refunds are processed within 7 business days.",
+    "answer": "Customers can return products within 30 days. Refunds are always instant.",
+    "expected_verdict": "PARTIALLY_SUPPORTED"
+  }
+]
